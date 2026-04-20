@@ -1,0 +1,25 @@
+artifact_path: /Users/User/Documents/LLM Evaluation/mlruns/1/models/m-21e01249a298420bb757dda6058396ba/artifacts
+flavors:
+  openai:
+    code: null
+    data: model.yaml
+    openai_version: 2.32.0
+  python_function:
+    data: model.yaml
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.openai
+    python_version: 3.13.9
+is_signature_from_type_hint: false
+mlflow_version: 3.11.1
+model_id: m-21e01249a298420bb757dda6058396ba
+model_uuid: m-21e01249a298420bb757dda6058396ba
+prompts: null
+run_id: b50b901bd8ee49d5aeb3fb2450efb001
+signature:
+  inputs: '[{"type": "string", "required": true}]'
+  outputs: '[{"type": "string", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-04-20 02:50:21.171305'
